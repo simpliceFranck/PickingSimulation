@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+*.egg-info/
+
+# CSV générés
+data/*.csv
+
+# Coverage
+htmlcov/
+.coverage
+
+# Explication code
+explication_code/
