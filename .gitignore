@@ -6,9 +6,6 @@ __pycache__/
 env/
 *.egg-info/
 
-# CSV générés
-data/*.csv
-
 # Coverage
 htmlcov/
 .coverage
